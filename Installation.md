@@ -1,8 +1,8 @@
 # Main software installation
 From your command line, 
 
-`git clone https://github.com/limix/struct-lmm2/`
+`git clone https://github.com/limix/CellRegMap/`
 
-`cd struct-lmm2`
+`cd CellRegMap`
 
 `pip install .`
