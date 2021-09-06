@@ -1,4 +1,4 @@
-# Main software installation
+## Main software installation
 
 From your command line, enter
 
