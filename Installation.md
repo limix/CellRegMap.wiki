@@ -1,8 +1,17 @@
 # Main software installation
-From your command line, 
 
-`git clone https://github.com/limix/CellRegMap/`
+From your command line, enter
 
-`cd CellRegMap`
+    pip install cellregmap
 
-`pip install .`
+in your command line.
+
+## Development mode
+
+To install it in development mode, enter
+
+    git clone https://github.com/limix/CellRegMap.git
+    cd CellRegMap
+    pip install -e .
+
+in your command line.
