@@ -4,3 +4,4 @@ Here we provide information on how to use our method, which is described in our 
 
 Information on the Installation can be found [here](https://github.com/limix/CellRegMap/wiki/Installation).
 
+Additional information on usage and tutorials can be found at the [CellRegMap webpage](https://limix.github.io/CellRegMap/).
